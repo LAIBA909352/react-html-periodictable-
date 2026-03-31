@@ -1,0 +1,26 @@
+export default function Row2(){
+ return(
+<>
+<tr>
+  <td>Li</td>
+  <td>Be</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>B</td>
+  <td>C</td>
+  <td>N</td>
+  <td>O</td>
+  <td>F</td>
+  <td>Ne</td>
+ </tr>
+</>
+);
+}

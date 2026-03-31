@@ -1,0 +1,25 @@
+export default function Row8(){
+return(
+<>
+<tr>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>Ce</td>
+  <td>Pr</td>
+  <td>Nd</td>
+  <td>Pm</td>
+  <td>Sm</td>
+  <td>Eu</td>
+  <td>Gd</td>
+  <td>Tb</td>
+  <td>Dy</td>
+  <td>Ho</td>
+  <td>Er</td>
+  <td>Tm</td>
+  <td>Yb</td>
+  <td>Lu</td>
+ </tr>
+</>
+);
+}

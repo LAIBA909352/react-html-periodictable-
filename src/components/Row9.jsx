@@ -1,0 +1,25 @@
+export default function Row9(){
+    return(
+    <>
+    <tr>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>Th</td>
+  <td>Pa</td>
+  <td>U</td>
+  <td>Np</td>
+  <td>Pu</td>
+  <td>Am</td>
+  <td>Cm</td>
+  <td>Bk</td>
+  <td>Cf</td>
+  <td>Es</td>
+  <td>Fm</td>
+  <td>Md</td>
+  <td>No</td>
+  <td>Lr</td>
+ </tr>
+    </>
+);
+}

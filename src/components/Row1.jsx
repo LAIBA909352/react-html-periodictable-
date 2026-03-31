@@ -1,0 +1,26 @@
+export default function Row1(){
+return(
+<>
+    <tr>
+  <td>H</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>He</td>
+ </tr>
+</>
+);
+}

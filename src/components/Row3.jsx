@@ -1,0 +1,26 @@
+export default function Row3(){
+return(
+<>
+<tr>
+  <td>Na</td>
+  <td>Mg</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>Al</td>
+  <td>Si</td>
+  <td>P</td>
+  <td>S</td>
+  <td>Cl</td>
+  <td>Ar</td>
+ </tr>
+</>
+);
+}
